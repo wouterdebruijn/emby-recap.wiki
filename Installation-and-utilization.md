@@ -1,7 +1,7 @@
 Welcome to this short Wiki page explaining the installation of Emby-Recap.
 
 # Software information and dependencies
-Emby recap is written in Deno utilizing the Fresh framework. (For the uninitiated, Deno is a secure next-gen runtime for JavaScript applications). The project is released as a Docker container but can be run with Deno directly.
+Emby recap is written in Deno utilizing the Fresh framework. (For the uninitiated, [Deno](https://deno.land/manual@v1.29.1/getting_started/installation) is a secure next-gen runtime for JavaScript applications). The project is released as a Docker container but can be run with Deno directly.
 
 This application uses the [Emby Replay Reporting](https://github.com/faush01/playback_reporting) plugin. This plugin only starts collecting user data after its installation.
 
